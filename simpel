@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>buat sayangku!</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    background: linear-gradient(45deg, #ff6a88, #ff9a8b, #a18cd1, #84fab0);
+    background-size: 400% 400%;
+    animation: gerak 10s ease infinite;
+    overflow: hidden;
+  }
+  @keyframes gerak {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  .card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    padding: 40px 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    max-width: 90%;
+  }
+  h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+  }
+  p {
+    font-size: 18px;
+    opacity: 0.9;
+  }
+  button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    background: white;
+    color: #ff6a88;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Halo!</h1>
+    <p>Selamat datang di halaman spesial ini ✨</p>
+    <button onclick="alert('Semoga harimu menyenangkan!')">Klik Aku</button>
+  </div>
+</body>
+</html>
